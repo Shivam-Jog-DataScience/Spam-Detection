@@ -1,0 +1,9 @@
+{
+  "rows_total": 5572,
+  "spam_rows": 747,
+  "ham_rows": 4825,
+  "spam_rate_pct": 13.41,
+  "duplicate_rows_total": 415,
+  "duplicate_rows_spam": 106,
+  "duplicate_rows_ham": 309
+}

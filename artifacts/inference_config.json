@@ -1,0 +1,15 @@
+{
+  "model_file": "artifacts/spam_detector_tfidf_logreg.joblib",
+  "default_threshold": 0.5,
+  "recommended_threshold_best_f1": 0.6949,
+  "recommended_threshold_high_precision": 0.7855,
+  "dataset_summary": {
+    "rows_total": 5572,
+    "spam_rows": 747,
+    "ham_rows": 4825,
+    "spam_rate_pct": 13.41,
+    "duplicate_rows_total": 415,
+    "duplicate_rows_spam": 106,
+    "duplicate_rows_ham": 309
+  }
+}

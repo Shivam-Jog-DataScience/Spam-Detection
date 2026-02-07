@@ -1,0 +1,14 @@
+{
+  "best_f1": {
+    "threshold": 0.6949348862707788,
+    "precision_spam": 0.9724770642201835,
+    "recall_spam": 0.828125,
+    "f1_spam": 0.8945147679324895
+  },
+  "high_precision": {
+    "threshold": 0.7854747280294133,
+    "precision_spam": 0.9805825242718447,
+    "recall_spam": 0.7890625,
+    "f1_spam": 0.8744588744588745
+  }
+}
